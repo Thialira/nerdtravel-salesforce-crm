@@ -60,7 +60,10 @@ ISNEW() && DATEVALUE(Data_da_Reserva__c) < TODAY()
 
 ## 📊 Relatórios e Painel Executivo
 
-Construção de relatório resumido (`Clientes com reservas e pacote de viagens`) agrupado por **Pacote de Viagem** e **Status da Reserva**, alimentando o **Painel Executivo NerdTravel** com totalização de receita (`R$`) e volume de viajantes.
+Construção do relatório `Vendas por Pacote de Viagem` (baseado no tipo de relatório `Clientes com reservas e pacote de viagens`), alimentando o **Painel Executivo NerdTravel** com dois componentes visuais:
+
+* **Gráfico de Colunas Verticais:** Comparativo de faturamento exibindo a **Soma de Valor Pago (`R$`)** no Eixo Y por **Pacote de Viagem (`Nome do Pacote`)** no Eixo X.
+* **Indicador de Métrica (KPI):** Card executivo destacando a receita total consolidada (**R$ 23k**) em tempo real.
 
 ![Painel Executivo NerdTravel](screenshots/Painel%20Executivo%20NerdTravel.png)
 
