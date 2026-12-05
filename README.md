@@ -82,4 +82,4 @@ Construção de relatório resumido (`Clientes com reservas e pacote de viagens`
 
 ---
 
-Desenvolvido por **Thiago Lira** — [LinkedIn]([https://www.linkedin.com/](https://www.linkedin.com/in/thialira-suportetecnico/)) *(substitua pelo link do seu perfil)*
+Desenvolvido por **Thiago Lira** — [LinkedIn](https://www.linkedin.com/in/thialira-suportetecnico/)
