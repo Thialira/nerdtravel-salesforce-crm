@@ -19,7 +19,7 @@ A solução foi estruturada aplicando boas práticas de modelagem de dados e aut
 
 ## 🗂️ Arquitetura do Modelo de Dados
 
-![Diagrama Entidade-Relacionamento](screenshots/schema-builder.png)
+![Diagrama Entidade-Relacionamento](screenshots/Diagrama%20ER.png)
 
 ### Objetos e Relacionamentos Implementados
 
@@ -34,7 +34,9 @@ A solução foi estruturada aplicando boas práticas de modelagem de dados e aut
 
 ### Modelo em Ação (Fórmulas, Roll-Up Summary e Listas Relacionadas)
 
-![Detalhes do Pacote de Viagem](screenshots/pacote-detalhes.png)
+![Detalhes do Pacote de Viagem - Parte 1](screenshots/Modelo%20em%20A%C3%A7%C3%A3o%2001.png)
+
+![Detalhes do Pacote de Viagem - Parte 2](screenshots/Modelo%20em%20A%C3%A7%C3%A3o%2002.png)
 
 ---
 
@@ -52,7 +54,7 @@ ISNEW() && DATEVALUE(Data_da_Reserva__c) < TODAY()
 * **Condição de Entrada:** Disparado **apenas quando** o registro é criado ou atualizado para atender à condição `Status_da_Reserva__c = "Confirmada"` (evitando reprocessamento desnecessário).
 * **Ação:** Localiza o registro pai em `Cliente__c` (`Id = {!$Record.Cliente__c}`) e atualiza o campo `Cliente_Vip__c` para `True`.
 
-![Fluxo de Automação VIP](screenshots/flow-vip.png)
+![Fluxo de Automação VIP](screenshots/Automa%C3%A7%C3%A3o.png)
 
 ---
 
@@ -60,7 +62,7 @@ ISNEW() && DATEVALUE(Data_da_Reserva__c) < TODAY()
 
 Construção de relatório resumido (`Clientes com reservas e pacote de viagens`) agrupado por **Pacote de Viagem** e **Status da Reserva**, alimentando o **Painel Executivo NerdTravel** com totalização de receita (`R$`) e volume de viajantes.
 
-![Painel Executivo NerdTravel](screenshots/dashboard-executivo.png)
+![Painel Executivo NerdTravel](screenshots/Painel%20Executivo%20NerdTravel.png)
 
 ---
 
@@ -80,4 +82,4 @@ Construção de relatório resumido (`Clientes com reservas e pacote de viagens`
 
 ---
 
-Desenvolvido por **Thiago Lira** — [LinkedIn](https://www.linkedin.com/) *(substitua pelo link do seu perfil)*
+Desenvolvido por **Thiago Lira** — [LinkedIn]([https://www.linkedin.com/](https://www.linkedin.com/in/thialira-suportetecnico/)) *(substitua pelo link do seu perfil)*
